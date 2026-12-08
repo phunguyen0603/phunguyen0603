@@ -1,54 +1,24 @@
-<h1 align="center">Hi there, I'm Nguyen Hoang Minh Phu 👋</h1>
+# Nguyen Hoang Minh Phu
 
-<h3 align="center">Embedded Systems Engineer (Robotics) | Final Year Student at HCMUT</h3>
+Final-year Computer Engineering student at Ho Chi Minh City University of Technology (HCMUT).
+I write embedded firmware in C/C++ for STM32 and ESP32 and like working close to the hardware: drivers, sensors, and communication protocols.
 
-<br/>
+## Projects
 
-I am a final-year student at Ho Chi Minh City University of Technology (HCMUT), specializing in Embedded Systems with a strong focus on Robotics. I am passionate about building intelligent hardware systems, writing efficient C/C++ code, and bridging the gap between software and the physical world.
+| Project | Description | Stack |
+|---|---|---|
+| [MotoMap S3](https://github.com/phunguyen0603/Vehicle_Map) | GPS navigation and fall-detection device for motorcycles, with offline maps and SOS alerts | C/C++, ESP32-S3, GPS (UART), IMU (I2C), SPI display |
+| [CNC Plotter](https://github.com/phunguyen0603/CNC-Drawing) | 2-axis drawing machine built from old DVD drives; STM32 executes G-code sent over UART | C, STM32F103, Python |
+| [Traffic Light Controller](https://github.com/phunguyen0603/STM32_TrafficLightSystem) | Bare-metal traffic light with a timer-based cooperative scheduler and FSMs | C, STM32F103RB |
+| [Color Sorting on FPGA](https://github.com/phunguyen0603/Color-Sorting-FPGA) | Color-based sorting system with a TCS3200 sensor and servo actuators | Verilog, Zynq-7000 |
 
-- 🔭 I’m currently focused on: **Embedded Systems, Microcontrollers, and Robotics**
-- 🌱 I’m currently learning: **Advanced control algorithms and RTOS**
-- 🎓 Education: **Ho Chi Minh City University of Technology (HCMUT)** - Senior Year
+## Skills
 
----
+- **Languages:** C, C++, Python, Verilog
+- **Embedded:** STM32 (ARM Cortex-M), ESP32, UART, I2C, SPI, PWM, BLE, Wi-Fi
+- **Tools:** Git, Linux (WSL2), STM32CubeIDE, Vivado, Altium Designer
 
-### 🛠️ Tech Stack & Tools
+## Contact
 
-**Languages:** <br/>
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-
-**Embedded & Hardware:** <br/>
-![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white) 
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) 
-![Robotics](https://img.shields.io/badge/Robotics-FF6F00?style=for-the-badge)
-
-**Tools & DevOps:** <br/>
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=phunguyen0603&show_icons=true&hide_border=true&bg_color=00000000" alt="Phu's GitHub Stats" width="48%">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=phunguyen0603&layout=compact&hide_border=true&bg_color=00000000" alt="Top Languages" width="48%">
-</div>
-
----
-
-### 📬 Connect with me
-
-<div align="center">
-  <a href="mailto:minhphunguyenhoang0603@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://linkedin.com/in/phunguyen0603">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://facebook.com/nguyen.phu.207043">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-</div>
+- Email: [minhphunguyenhoang0603@gmail.com](mailto:minhphunguyenhoang0603@gmail.com)
+- LinkedIn: [linkedin.com/in/phunguyen0603](https://linkedin.com/in/phunguyen0603)
